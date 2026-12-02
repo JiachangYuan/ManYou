@@ -57,7 +57,6 @@
 │       │   └── BookStore / ReaderOptions / ThemeColors ...      # 存储与设置
 │       ├── assets/           # waifu2x / Anime4K ONNX 模型
 │       └── res/              # 布局、主题、图标
-├── docs/需求与范围.md         # 需求、范围取舍、版本演进与兼容性调研（权威文档）
 └── 漫游-v0.29.1.apk          # 当前构建产物（旧名「漫读」时期打包，装机显示名需重新构建后生效）
 ```
 
@@ -69,5 +68,3 @@
 cd android
 ./gradlew :app:assembleDebug
 ```
-
-> 详细需求边界、各版本的实现说明与 Komga OPDS 兼容性调研，见 [docs/需求与范围.md](file:///C:/Users/74779/Desktop/project/iosKeda/docs/需求与范围.md)。
