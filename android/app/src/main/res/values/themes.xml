@@ -1,0 +1,66 @@
+<resources xmlns:android="http://schemas.android.com/apk/res/android">
+    <!--
+      基础主题：派生属性统一引用 ?attr/colorPrimary，
+      这样每个主题色变体只要覆盖 colorPrimary 一行，按钮、Tab、开关、进度条、
+      选中态、输入光标就会一起换色（见 ThemeColors / ThemedActivity）。
+    -->
+    <style name="Theme.Roam" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@color/bg_grouped</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/bg_grouped</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="colorPrimary">@color/tint_blue</item>
+        <item name="colorSecondary">?attr/colorPrimary</item>
+        <item name="colorAccent">?attr/colorPrimary</item>
+        <item name="colorControlActivated">?attr/colorPrimary</item>
+        <item name="android:colorBackground">@color/bg_grouped</item>
+        <item name="android:windowBackground">@color/bg_grouped</item>
+    </style>
+
+    <style name="Theme.Roam.Blue" parent="Theme.Roam">
+        <item name="colorPrimary">@color/tint_blue</item>
+    </style>
+    <style name="Theme.Roam.Orange" parent="Theme.Roam">
+        <item name="colorPrimary">@color/tint_orange</item>
+    </style>
+    <style name="Theme.Roam.Red" parent="Theme.Roam">
+        <item name="colorPrimary">@color/tint_red</item>
+    </style>
+    <style name="Theme.Roam.Green" parent="Theme.Roam">
+        <item name="colorPrimary">@color/tint_green</item>
+    </style>
+    <style name="Theme.Roam.Purple" parent="Theme.Roam">
+        <item name="colorPrimary">@color/tint_purple</item>
+    </style>
+    <style name="Theme.Roam.Teal" parent="Theme.Roam">
+        <item name="colorPrimary">@color/tint_teal</item>
+    </style>
+    <style name="Theme.Roam.Pink" parent="Theme.Roam">
+        <item name="colorPrimary">@color/tint_pink</item>
+    </style>
+
+    <!-- 选项菜单的进出动画：锚定 PopupWindow 与居中回退弹窗共用，
+         出现 200ms 从右下展开、收起 145ms 回缩淡出，避免「啪」地一下出现 -->
+    <style name="OptionPopupAnimation" parent="@android:style/Animation">
+        <item name="android:windowEnterAnimation">@anim/option_popup_enter</item>
+        <item name="android:windowExitAnimation">@anim/option_popup_exit</item>
+    </style>
+
+    <!--
+      全 App 统一的输入框样式：与设置页 / 服务器弹窗同一套视觉语言——
+      圆角卡片背景（input_bg）、统一内边距与文字层级、hint 用次级文字色，
+      光标与选中态跟随主题色（colorControlActivated 已在主题里统一）。
+      XML 布局直接 style 引用；代码创建的输入框用 DialogInputs 统一走这套。
+    -->
+    <style name="ManLuInput">
+        <item name="android:background">@drawable/input_bg</item>
+        <item name="android:paddingStart">12dp</item>
+        <item name="android:paddingEnd">12dp</item>
+        <item name="android:paddingTop">11dp</item>
+        <item name="android:paddingBottom">11dp</item>
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textColorHint">@color/text_secondary</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:maxLines">1</item>
+    </style>
+</resources>

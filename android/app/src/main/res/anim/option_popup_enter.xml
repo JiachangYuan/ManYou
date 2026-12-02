@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 选项弹窗出现：从触发点一侧「长出来」——轻微放大 + 上浮 + 淡入。
+     pivot 放在右下，是因为菜单通常贴在屏幕右侧、锚点在下方，
+     视觉上像是从右下角那个按钮展开，而不是整块突然砸在屏幕上。 -->
+<set xmlns:android="http://schemas.android.com/apk/res/android"
+    android:interpolator="@android:anim/decelerate_interpolator"
+    android:shareInterpolator="true">
+
+    <alpha
+        android:fromAlpha="0.0"
+        android:toAlpha="1.0"
+        android:duration="200" />
+
+    <scale
+        android:fromXScale="0.90"
+        android:toXScale="1.0"
+        android:fromYScale="0.90"
+        android:toYScale="1.0"
+        android:pivotX="90%"
+        android:pivotY="100%"
+        android:duration="200" />
+
+    <translate
+        android:fromYDelta="8%"
+        android:toYDelta="0"
+        android:duration="200" />
+</set>

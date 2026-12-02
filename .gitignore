@@ -1,0 +1,32 @@
+# Gradle / 构建产物
+.gradle/
+build/
+*/build/
+android/build/
+android/app/build/
+
+# 本地环境配置（含本机 SDK 路径，不入库）
+android/local.properties
+
+# IDE
+.idea/
+*.iml
+captures/
+
+# 构建输出
+*.apk
+*.aab
+*.ap_
+*.dex
+*.class
+
+# 签名密钥（切勿入库）
+*.jks
+*.keystore
+keystore.properties
+
+# 临时/工作目录
+.workbuddy/
+*.log
+.DS_Store
+Thumbs.db

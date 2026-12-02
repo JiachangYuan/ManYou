@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  全 App 统一的输入框模板：代码创建的弹窗（搜索、隐私密码、压缩包密码等）
+  通过 DialogInputs.inflate 使用，与 dialog_add_server.xml 里的
+  style="@style/ManLuInput" 指向同一个样式来源。
+-->
+<EditText xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/inputField"
+    style="@style/ManLuInput"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:inputType="text" />

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@android:color/transparent">
+
+    <ImageView
+        android:id="@+id/imgScrollPage"
+        android:layout_width="match_parent"
+        android:layout_height="480dp"
+        android:adjustViewBounds="false"
+        android:background="#18FFFFFF"
+        android:contentDescription="漫画页"
+        android:scaleType="fitCenter" />
+
+    <TextView
+        android:id="@+id/tvScrollNum"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="bottom|end"
+        android:layout_margin="8dp"
+        android:background="@drawable/page_pill"
+        android:paddingStart="8dp"
+        android:paddingEnd="8dp"
+        android:paddingTop="2dp"
+        android:paddingBottom="2dp"
+        android:textColor="#FFFFFF"
+        android:textSize="10sp" />
+</FrameLayout>

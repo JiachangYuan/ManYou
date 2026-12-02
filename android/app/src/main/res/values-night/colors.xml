@@ -1,0 +1,16 @@
+<resources>
+    <color name="bg_grouped">#000000</color>
+    <color name="card_white">#1C1C1E</color>
+    <color name="text_primary">#F2F2F7</color>
+    <color name="text_secondary">#98989D</color>
+    <color name="separator">#3A3A3C</color>
+
+    <!-- 深色背景下提高明度，保证文字 / 图标在纯黑上仍然清晰 -->
+    <color name="tint_blue">#0A84FF</color>
+    <color name="tint_orange">#FF9F0A</color>
+    <color name="tint_red">#FF453A</color>
+    <color name="tint_green">#30D158</color>
+    <color name="tint_purple">#BF5AF2</color>
+    <color name="tint_teal">#40C8E0</color>
+    <color name="tint_pink">#FF375F</color>
+</resources>

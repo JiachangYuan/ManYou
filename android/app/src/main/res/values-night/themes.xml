@@ -1,0 +1,15 @@
+<resources xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- 深色模式下的基础主题；主题色变体定义在 values/themes.xml，父主题按配置解析到这里 -->
+    <style name="Theme.Roam" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:statusBarColor">@color/bg_grouped</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:navigationBarColor">@color/bg_grouped</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="colorPrimary">@color/tint_blue</item>
+        <item name="colorSecondary">?attr/colorPrimary</item>
+        <item name="colorAccent">?attr/colorPrimary</item>
+        <item name="colorControlActivated">?attr/colorPrimary</item>
+        <item name="android:colorBackground">@color/bg_grouped</item>
+        <item name="android:windowBackground">@color/bg_grouped</item>
+    </style>
+</resources>

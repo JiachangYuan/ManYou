@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 退出页保持不透明且不移动，直到新页淡入覆盖，避免两页之间露出黑色窗口背景 -->
+<alpha xmlns:android="http://schemas.android.com/apk/res/android"
+    android:duration="110"
+    android:fromAlpha="1.0"
+    android:toAlpha="1.0" />
